@@ -1,0 +1,184 @@
+\documentclass{beamer}
+\usetheme{Berlin}
+\usecolortheme{rose}
+
+\title{Creating Presentations with Beamer}
+\author{SAHEJ AND BRIANNA}
+\institute{NYIT}
+\date{\today}
+
+\begin{document}
+	
+	% Title slide
+	\frame{\titlepage}
+	
+	% Slide 1
+	\begin{frame}
+		\frametitle{What is Beamer?}
+		
+		Beamer helps you make presentation slides using LaTeX.
+		
+		\vspace{0.5cm}
+		
+		\textbf{Why use Beamer?}
+		\begin{itemize}
+			\item Makes professional-looking slides
+			\item Great for math equations
+			\item Creates PDF files
+			\item Free to use
+		\end{itemize}
+	\end{frame}
+	
+	% Slide 2
+	\begin{frame}
+		\frametitle{Getting Started}
+		
+		Every Beamer presentation needs:
+		
+		\begin{enumerate}
+			\item A document class: \texttt{beamer}
+			\item A theme (controls how slides look)
+			\item Your title and name
+			\item Your slides in "frames"
+		\end{enumerate}
+		
+		\vspace{0.5cm}
+		
+		That's it, You're ready to make slides.
+	\end{frame}
+	
+	% Slide 3
+	\begin{frame}
+		\frametitle{Making Bullet Points}
+		
+		Use \texttt{itemize} for bullet points:
+		
+		\begin{itemize}
+			\item First point
+			\item Second point
+			\item Third point
+		\end{itemize}
+		
+		\vspace{0.5cm}
+		
+		Use \texttt{enumerate} for numbers:
+		
+		\begin{enumerate}
+			\item Step one
+			\item Step two
+			\item Step three
+		\end{enumerate}
+	\end{frame}
+	
+	% Slide 4
+	\begin{frame}
+		\frametitle{Math is Easy}
+		
+		Beamer makes math look great
+		
+		\vspace{0.5cm}
+		
+		Simple equation: $y = mx+ b$
+		
+		\vspace{0.5cm}
+		
+		Bigger equation:
+		$$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$
+		
+		\vspace{0.5cm}
+		
+
+	\end{frame}
+	
+	% Slide 5
+	\begin{frame}
+		\frametitle{Making Text Stand Out}
+		
+		You can format text easily:
+		
+		\begin{itemize}
+			\item \textbf{Bold text} for emphasis
+			\item \textit{Italic text} for style
+			\item \underline{Underlined text}
+			\item \textcolor{red}{Colored text} to highlight
+		\end{itemize}
+		
+		\vspace{0.5cm}
+		
+		Mix them: \textbf{\textcolor{blue}{Bold and Blue}}
+	\end{frame}
+	
+	% Slide 6
+	\begin{frame}
+		\frametitle{Two Columns}
+		
+		\begin{columns}
+			\column{0.5\textwidth}
+			\textbf{Left Side}
+			
+			\begin{itemize}
+				\item Point A
+				\item Point B
+				\item Point C
+			\end{itemize}
+			
+			\column{0.5\textwidth}
+			\textbf{Right Side}
+			
+			\begin{itemize}
+				\item Point X
+				\item Point Y
+				\item Point Z
+			\end{itemize}
+		\end{columns}
+		
+		\vspace{0.5cm}
+		
+		Separated columns
+	\end{frame}
+	
+	% Slide 7
+	\begin{frame}
+		\frametitle{Revealing Points One by One}
+		
+		Watch as points appear:
+		
+		\begin{itemize}
+			\item First point shows up \pause
+			\item Then the second point \pause
+			\item Finally the third point
+		\end{itemize}
+		
+		\vspace{0.5cm}
+		
+		Just add \texttt{\textbackslash pause} after each item
+	\end{frame}
+	
+	% Slide 8
+	\begin{frame}
+		\frametitle{How to Use This}
+		
+		\textbf{Step 1:} Go to TeXstudio
+		
+		\textbf{Step 2:} Write your code
+		
+		\textbf{Step 3:} Click "Build and View" or F5 to see your slides
+		
+		\textbf{Step 4:} Edit and make it your own
+	\end{frame}
+	
+	
+	% Final slide
+	\begin{frame}
+		\frametitle{Thank You!}
+		
+		\begin{center}
+			{\Large Any Questions?}
+			
+			\vspace{1cm}
+			
+			THANKS FOR LISTENING!
+		\end{center}
+	\end{frame}
+	
+\end{document}
